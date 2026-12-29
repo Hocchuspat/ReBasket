@@ -1,0 +1,3 @@
+version,customers,total_items,repeat_items,median_pct,customer_mean_pct,item_weighted_pct
+Первоначальный расчёт,2893,292279,120538,27.027027,30.649321,41.240732
+После очистки,2872,290716,119792,26.705426,30.470837,41.205850

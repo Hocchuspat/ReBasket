@@ -1,0 +1,13 @@
+{
+  "test_month": "2011-11",
+  "customers": 1660,
+  "gain_pp": 1.6589330084158214,
+  "paired_bootstrap_95_pp": [
+    1.1882926754828231,
+    2.142015433754452
+  ],
+  "bootstrap_seed": 42,
+  "bootstrap_samples": 10000,
+  "candidate_recall_100": 0.38988736250753964,
+  "oracle_recall_10": 0.35203428169744555
+}

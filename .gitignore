@@ -1,0 +1,15 @@
+.venv/
+.cache/
+.mentor-draft/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+data/raw/
+data/processed/
+artifacts/
+*.log
